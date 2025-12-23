@@ -1,0 +1,5 @@
+x402.clients.httpx
+eth-account
+httpx
+python-dotenv
+

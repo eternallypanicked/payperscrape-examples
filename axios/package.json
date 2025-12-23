@@ -1,0 +1,32 @@
+{
+  "name": "payperscrape-examples-axios",
+  "version": "1.0.0",
+  "description": "Node.js TypeScript project for PayPerScrape examples using axios",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "build": "tsc",
+    "dev": "ts-node index.ts"
+  },
+  "keywords": [
+    "payperscrape",
+    "x402",
+    "web-scraping",
+    "axios"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@x402/evm": "^2.0.0",
+    "@x402/fetch": "^2.0.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
+
